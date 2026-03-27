@@ -11,8 +11,11 @@ const App = () => {
   return (
     <div style={styles.container}>
       {/* Стили прописаны внизу в объекте или через тег style */}
-      <style>{hoverAnimations}</style>
-
+      <style>{`
+        { box-sizing: border-box; margin: 0; padding: 0; }
+        body { margin: 0; padding: 0; background: #0a0a0f; }
+        html { background: #0a0a0f; }
+      `}</style>
       <div style={{ ...styles.content, opacity: isVisible ? 1 : 0, transform: isVisible ? 'translateY(0)' : 'translateY(20px)' }}>
         
         {/* ВЕРХНИЙ БЛОК (HERO SECTION) */}
@@ -78,6 +81,7 @@ const styles = {
     fontFamily: '"Segoe UI", Roboto, Helvetica, Arial, sans-serif',
     overflow: 'hidden',
   },
+  
   content: {
     width: '100%',
     maxWidth: '450px',
