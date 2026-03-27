@@ -47,9 +47,12 @@ const App = () => {
 
           {/* 2GIS — Менять ссылку в href */}
           <a href="https://go.2gis.com/gUfxx" target="_blank" rel="noreferrer" className="neon-button" style={styles.button}>
-            <svg style={styles.icon} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-            2GIS (КАРТА)
-          </a>
+  <svg style={styles.icon} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+    <circle cx="12" cy="10" r="3"></circle>
+  </svg>
+  2GIS (КАРТА)
+</a>
 
           {/* ПОЗВОНИТЬ — Менять номер в tel: */}
           <a href="tel:+777763001313" className="neon-button" style={{ ...styles.button, borderColor: '#00f2ff', color: '#00f2ff' }}>
